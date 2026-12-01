@@ -13,6 +13,9 @@ Packaged Windows build of the experience (Unreal Engine).
 
 - Windows 10/11, 64-bit
 - A GPU with up-to-date drivers (DirectX 12 / Vulkan capable)
+- Meta Quest 3 headset connected to the PC via Quest Link or Air Link (only tested on Quest 3; other headsets are untested)
+- Meta Quest Touch motion controllers (required; hand tracking and gamepads are not supported). Haptic feedback is delivered through the controllers.
+- Meta Quest PC app (Meta Horizon Link) installed and running before launch
 
 ## Notes
 
