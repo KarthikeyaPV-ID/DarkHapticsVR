@@ -1,4 +1,4 @@
-﻿# DH Final Build (Test_2)
+﻿# Dark Haptics VR Final Build 
 
 Packaged Windows build of the experience (Unreal Engine).
 
@@ -13,7 +13,6 @@ Packaged Windows build of the experience (Unreal Engine).
 
 - Windows 10/11, 64-bit
 - A GPU with up-to-date drivers (DirectX 12 / Vulkan capable)
-- TODO: list headset / controller requirements if this is a VR experience (the build includes the Meta XR plugin)
 
 ## Notes
 
