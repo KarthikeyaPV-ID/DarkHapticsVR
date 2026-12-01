@@ -1,0 +1,6 @@
+﻿# Build output and release archives are distributed via GitHub Releases, not git
+Windows/
+release/
+*.zip
+*.7z
+*.pdb
